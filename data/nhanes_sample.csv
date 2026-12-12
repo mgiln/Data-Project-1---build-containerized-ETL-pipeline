@@ -1,0 +1,201 @@
+id,gender,age,race_hispanic_origin,annual_household_income,weight_kg,education,bmi,height_cm,diabetes,cat_alcohol,general_health_condition,total_daily_steps,total_daily_physactivity
+62161,Male,22,Non-Hispanic White,"$75,000 to $99,999",69.2,HS/HS equivalent,23.3,172.3,No,Never drinker,Good,9746.833333333334,13194.086166666666
+62162,Female,3,Mexican American,"$15,000 to $19,999",12.7,NA,14.2,94.7,No,Missing alcohol,Excellent,NA,NA
+62163,Male,14,Other Race - Including Multi-Rac,"$100,000 and Over",49.4,NA,17.3,168.9,No,Missing alcohol,Good,8257,15756.930714285714
+62164,Female,44,Non-Hispanic White,"$45,000 to $54,999",67.2,More than HS,23.2,170.1,No,Missing alcohol,Excellent,6576.571428571428,13411.411
+62165,Female,14,Non-Hispanic Black,"$15,000 to $19,999",69.1,NA,27.2,159.4,No,Missing alcohol,Fair,13557.666666666666,19296.154
+62166,Male,9,Non-Hispanic White,NA,28.8,NA,16.2,133.4,No,Missing alcohol,Excellent,10145.666666666666,21593.120333333332
+62167,Male,0,Other Race - Including Multi-Rac,NA,10.8,NA,NA,NA,NA,Missing alcohol,Very good,NA,NA
+62168,Male,6,Other Race - Including Multi-Rac,"$75,000 to $99,999",23.6,NA,15.4,123.6,No,Missing alcohol,Excellent,13416.285714285714,23197.626571428573
+62169,Male,21,Other Race - Including Multi-Rac,"$ 5,000 to $ 9,999",54.6,HS/HS equivalent,20.1,164.8,No,Missing alcohol,Good,4019.1428571428573,10019.077714285715
+62170,Male,15,Other Race - Including Multi-Rac,"$100,000 and Over",63.5,NA,18.2,187,No,Missing alcohol,Very good,6497,10488.630142857142
+62171,Male,14,Mexican American,"$55,000 to $64,999",58.2,NA,19.9,171,No,Missing alcohol,Good,10900.857142857143,14319.232
+62172,Female,43,Non-Hispanic Black,"$20,000 to $24,999",98.6,HS/HS equivalent,33.3,172,No,Moderate drinker,Good,NA,NA
+62173,Female,2,Mexican American,"Under $20,000",13.3,NA,15.9,91.5,No,Missing alcohol,Fair,NA,NA
+62174,Male,80,Non-Hispanic White,"$65,000 to $74,999",95.8,More than HS,33.9,168.1,No,Former drinker,Fair,1937.5,8587.774833333333
+62175,Male,5,Non-Hispanic White,"$10,000 to $14,999",23.9,NA,16.7,119.8,No,Missing alcohol,Excellent,NA,NA
+62176,Female,34,Non-Hispanic White,"$100,000 and Over",68.7,More than HS,23.3,171.6,No,Moderate drinker,Very good,NA,NA
+62177,Male,51,Other Race - Including Multi-Rac,NA,57.3,HS/HS equivalent,20.1,168.9,No,Missing alcohol,Good,5040.285714285715,11917.969857142856
+62178,Male,80,Non-Hispanic White,"$ 0 to $ 4,999",85.9,HS/HS equivalent,28.5,173.5,No,Never drinker,Fair,6664.428571428572,7488.677285714286
+62179,Male,55,Other Race - Including Multi-Rac,"$100,000 and Over",91.4,More than HS,27.6,182.1,No,Former drinker,Very good,NA,NA
+62180,Male,35,Non-Hispanic White,"$20,000 to $24,999",89,More than HS,27.9,178.7,No,Missing alcohol,Good,11398.142857142857,14205.184714285713
+62181,Male,9,Mexican American,"$15,000 to $19,999",29.6,NA,16.4,134.5,No,Missing alcohol,Excellent,NA,NA
+62182,Male,75,Non-Hispanic White,"$20,000 and Over",NA,More than HS,NA,NA,No,Missing alcohol,Very good,NA,NA
+62183,Male,6,Non-Hispanic Black,"$75,000 to $99,999",26.6,NA,16.1,128.6,No,Missing alcohol,Excellent,10087,20749.989333333335
+62184,Male,26,Non-Hispanic Black,"$100,000 and Over",68.9,HS/HS equivalent,22.1,176.6,No,Moderate drinker,Good,9240,13613.24942857143
+62185,Male,16,Mexican American,NA,56.8,NA,19.7,170,No,Missing alcohol,Good,NA,NA
+62186,Female,17,Non-Hispanic Black,"$20,000 to $24,999",63.5,NA,22.9,166.4,No,Missing alcohol,Very good,5508.833333333333,12723.669166666667
+62187,Female,9,Mexican American,NA,30.8,NA,16.4,137,No,Missing alcohol,Good,13780.5,20461.7505
+62188,Male,2,Other Hispanic,"$20,000 to $24,999",11.8,NA,17.5,82,No,Missing alcohol,Fair,NA,NA
+62189,Female,30,Other Race - Including Multi-Rac,"$65,000 to $74,999",54.4,More than HS,22.4,156,No,Moderate drinker,Very good,8919.666666666666,18551.463333333333
+62190,Female,15,Mexican American,"$25,000 to $34,999",38.5,NA,17,150.5,No,Missing alcohol,Excellent,2058,8170.541
+62191,Male,70,Non-Hispanic Black,"$75,000 to $99,999",NA,HS/HS equivalent,NA,NA,No,Missing alcohol,Good,21.142857142857142,7305.430714285714
+62192,Female,11,Mexican American,"$35,000 to $44,999",62.8,NA,26.7,153.5,No,Missing alcohol,Excellent,NA,NA
+62193,Male,17,Non-Hispanic Black,"$25,000 to $34,999",98.4,NA,28.5,185.7,No,Missing alcohol,Good,21877.85714285714,15092.507714285714
+62194,Female,9,Non-Hispanic White,"$100,000 and Over",26.7,NA,14.7,134.7,No,Missing alcohol,Excellent,8902.666666666666,19650.477666666666
+62195,Male,35,Non-Hispanic Black,"$45,000 to $54,999",97.4,More than HS,28.2,185.9,No,Missing alcohol,Very good,NA,NA
+62196,Male,1,Non-Hispanic White,"$55,000 to $64,999",10.9,NA,NA,NA,No,Missing alcohol,Excellent,NA,NA
+62197,Female,16,Non-Hispanic Black,"$100,000 and Over",63,NA,22.4,167.6,No,Missing alcohol,Good,7112.285714285715,11789.89
+62198,Male,7,Non-Hispanic White,"$10,000 to $14,999",26.3,NA,17.4,122.8,No,Missing alcohol,Very good,12713,23156.13757142857
+62199,Male,57,Non-Hispanic White,"$100,000 and Over",96.9,More than HS,28,186,No,Moderate drinker,Very good,13418,14547.743285714285
+62200,Male,42,Other Race - Including Multi-Rac,"$100,000 and Over",73.7,More than HS,27.6,163.4,No,Moderate drinker,Very good,NA,NA
+62201,Female,58,Other Race - Including Multi-Rac,"$25,000 to $34,999",NA,Less than HS,NA,NA,No,Missing alcohol,Very good,NA,NA
+62202,Male,36,Mexican American,"$75,000 to $99,999",80.2,Less than HS,24.7,180.1,No,Moderate drinker,Very good,12873.142857142857,16367.766857142857
+62203,Male,8,Non-Hispanic Black,"$20,000 and Over",29.2,NA,16.2,134.3,No,Missing alcohol,Excellent,11031.285714285714,26265.31342857143
+62204,Female,9,Other Race - Including Multi-Rac,"$100,000 and Over",NA,NA,NA,NA,No,Missing alcohol,Excellent,NA,NA
+62205,Male,28,Non-Hispanic White,"$100,000 and Over",84.8,More than HS,28.9,171.4,No,Moderate drinker,Good,6405.333333333333,10223.355666666666
+62206,Female,35,Non-Hispanic White,"$75,000 to $99,999",81.5,More than HS,29.1,167.4,No,Missing alcohol,Good,12710.333333333334,15459.181166666667
+62207,Male,0,Non-Hispanic Black,"$20,000 to $24,999",5.1,NA,NA,NA,NA,Missing alcohol,Excellent,NA,NA
+62208,Male,38,Other Hispanic,"$35,000 to $44,999",63.2,More than HS,22.2,168.7,No,Missing alcohol,Good,10848.333333333334,17515.149333333335
+62209,Female,62,Mexican American,"$25,000 to $34,999",53.5,Less than HS,26,143.4,No,Former drinker,Fair,10765.714285714286,13783.363857142856
+62210,Male,15,Non-Hispanic White,"$100,000 and Over",83.7,NA,26,179.4,No,Missing alcohol,Very good,10740,15733.581
+62211,Female,63,Mexican American,"$55,000 to $64,999",NA,Less than HS,NA,NA,Yes,Missing alcohol,Poor,NA,NA
+62212,Female,8,Non-Hispanic Black,"$20,000 and Over",NA,NA,NA,NA,No,Missing alcohol,Excellent,NA,NA
+62213,Male,2,Non-Hispanic Black,"$15,000 to $19,999",16.2,NA,NA,NA,No,Missing alcohol,Good,NA,NA
+62214,Female,22,Non-Hispanic Black,"$35,000 to $44,999",70.9,HS/HS equivalent,23.8,172.7,No,Missing alcohol,Good,5075.5,13217.63725
+62215,Female,65,Non-Hispanic White,"Under $20,000",60.2,More than HS,26.7,150.1,Yes,Never drinker,Good,13846.166666666666,17363.859166666665
+62216,Male,0,Non-Hispanic White,"$100,000 and Over",7.8,NA,NA,NA,NA,Missing alcohol,Excellent,NA,NA
+62217,Female,77,Mexican American,"$15,000 to $19,999",69.8,Less than HS,30.6,151.1,Yes,Never drinker,Good,3527,13927.088714285714
+62218,Female,38,Non-Hispanic Black,"$75,000 to $99,999",108.2,More than HS,45.4,154.4,No,Missing alcohol,Good,7387.666666666667,12268.366
+62219,Female,2,Mexican American,"$15,000 to $19,999",17.2,NA,18.4,96.7,No,Missing alcohol,Very good,NA,NA
+62220,Female,31,Non-Hispanic Black,"$55,000 to $64,999",113.1,More than HS,40.4,167.3,No,Moderate drinker,Good,5597.571428571428,11684.461714285715
+62221,Female,41,Non-Hispanic Black,"$75,000 to $99,999",145.2,More than HS,52.6,166.2,No,Moderate drinker,Good,NA,NA
+62222,Male,32,Non-Hispanic White,"$100,000 and Over",80.1,More than HS,25,179,No,Moderate drinker,Good,8544.285714285714,10342.854857142858
+62223,Male,54,Other Race - Including Multi-Rac,NA,55.4,HS/HS equivalent,20.5,164.4,No,Moderate drinker,Good,9465.75,13026.682499999999
+62224,Female,29,Other Hispanic,"$55,000 to $64,999",80.6,Less than HS,27.2,172,No,Never drinker,Good,9345.142857142857,19422.89842857143
+62225,Female,13,Mexican American,"$100,000 and Over",54.7,NA,20.1,165,No,Missing alcohol,Very good,8261.57142857143,16984.209
+62226,Male,80,Other Hispanic,"$55,000 to $64,999",73.1,More than HS,28.4,160.5,No,Never drinker,Excellent,7025.428571428572,9328.366142857143
+62227,Male,19,Non-Hispanic White,"$100,000 and Over",72.2,NA,22.7,178.3,No,Moderate drinker,Excellent,16903.571428571428,16969.86357142857
+62228,Male,50,Non-Hispanic White,"$75,000 to $99,999",164.9,More than HS,43.4,195,Yes,Moderate drinker,Good,4696.857142857143,6930.666571428572
+62229,Female,31,Non-Hispanic White,"$25,000 to $34,999",84.1,More than HS,28.6,171.4,No,Missing alcohol,Good,5184.8,13048.2744
+62230,Male,75,Non-Hispanic White,"$20,000 to $24,999",84.8,Less than HS,29.7,168.9,No,Missing alcohol,Good,4210.428571428572,8894.533142857143
+62231,Female,48,Mexican American,"$100,000 and Over",90.1,HS/HS equivalent,33.2,164.7,No,Missing alcohol,Good,9385.714285714286,19025.426571428572
+62232,Female,42,Non-Hispanic White,"$75,000 to $99,999",97,More than HS,31.6,175.3,No,Moderate drinker,Good,6477.833333333333,8327.0445
+62233,Female,63,Mexican American,"$25,000 to $34,999",102.4,Less than HS,45.2,150.5,Yes,Missing alcohol,Fair,4630.2,13723.8628
+62234,Male,23,Non-Hispanic Black,"$100,000 and Over",76.9,More than HS,23.8,179.7,No,Missing alcohol,Very good,21570,17290.5015
+62235,Female,2,Non-Hispanic White,"$100,000 and Over",12.8,NA,15.7,90.2,No,Missing alcohol,Excellent,NA,NA
+62236,Male,61,Other Race - Including Multi-Rac,"$100,000 and Over",70.8,More than HS,23.2,174.6,No,Missing alcohol,Very good,11853.5,11813.013500000001
+62237,Female,58,Non-Hispanic White,"$35,000 to $44,999",99.4,More than HS,39.9,157.8,No,Former drinker,Good,12923.142857142857,13977.417714285713
+62238,Female,0,Non-Hispanic White,"$45,000 to $54,999",7.5,NA,NA,NA,NA,Missing alcohol,Excellent,NA,NA
+62239,Female,22,Other Hispanic,"$75,000 to $99,999",57.4,HS/HS equivalent,23.3,156.9,No,Missing alcohol,Good,12478.857142857143,14134.461
+62240,Female,14,Other Hispanic,"$75,000 to $99,999",57.1,NA,21.2,164.2,No,Missing alcohol,Good,5580.285714285715,11494.764714285715
+62241,Male,2,Other Hispanic,"$75,000 to $99,999",15.2,NA,NA,NA,No,Missing alcohol,Excellent,NA,NA
+62242,Male,24,Non-Hispanic White,"$25,000 to $34,999",82.7,More than HS,27,174.9,No,Moderate drinker,Excellent,18206.666666666668,20577.638
+62243,Female,1,Non-Hispanic White,"$100,000 and Over",9.9,NA,NA,NA,No,Missing alcohol,Excellent,NA,NA
+62244,Male,1,Mexican American,"$100,000 and Over",10.6,NA,NA,NA,No,Missing alcohol,Excellent,NA,NA
+62245,Male,8,Other Race - Including Multi-Rac,"$100,000 and Over",23.6,NA,15.3,124.1,No,Missing alcohol,Excellent,14782.166666666666,18695.7015
+62246,Female,0,Mexican American,NA,4.9,NA,NA,NA,NA,Missing alcohol,Good,NA,NA
+62247,Female,0,Non-Hispanic Black,"$35,000 to $44,999",NA,NA,NA,NA,NA,Missing alcohol,Excellent,NA,NA
+62248,Male,65,Other Race - Including Multi-Rac,"$45,000 to $54,999",71,Less than HS,26.6,163.3,No,Never drinker,Poor,8965.666666666666,8609.251333333334
+62249,Female,26,Non-Hispanic White,"$15,000 to $19,999",53.6,More than HS,20.3,162.4,No,Missing alcohol,Good,3911.714285714286,9280.288714285714
+62250,Male,34,Mexican American,"$100,000 and Over",83.1,More than HS,25.9,179,No,Missing alcohol,Very good,NA,NA
+62251,Female,51,Other Race - Including Multi-Rac,"$20,000 and Over",78.6,More than HS,31.9,156.9,Borderline,Moderate drinker,Fair,6542,11614.3796
+62252,Female,11,Mexican American,"$100,000 and Over",38.8,NA,16,155.7,No,Missing alcohol,Good,6675.142857142857,14428.546714285714
+62253,Male,18,Non-Hispanic White,"$75,000 to $99,999",53.3,NA,17.2,175.9,No,Never drinker,Very good,11190.25,19455.1235
+62254,Male,14,Non-Hispanic Black,"$20,000 and Over",50,NA,19.4,160.6,No,Missing alcohol,Very good,NA,NA
+62255,Male,65,Non-Hispanic White,"$10,000 to $14,999",71,HS/HS equivalent,27.1,161.8,No,Former drinker,Good,6031.857142857143,9539.716
+62256,Male,80,Non-Hispanic White,"$20,000 to $24,999",77.8,Less than HS,26,173.1,No,Missing alcohol,Good,2715,6396.434
+62257,Female,2,Mexican American,NA,21.1,NA,23.1,95.5,No,Missing alcohol,Very good,NA,NA
+62258,Male,47,Other Hispanic,"$25,000 to $34,999",87.9,Less than HS,31,168.3,No,Missing alcohol,Fair,12405.42857142857,7997.910857142857
+62259,Male,61,Non-Hispanic Black,"$15,000 to $19,999",135.5,More than HS,41.7,180.2,Yes,Former drinker,Good,3044.714285714286,8007.129714285714
+62260,Male,10,Non-Hispanic White,"$100,000 and Over",31.5,NA,14.9,145.5,No,Missing alcohol,Excellent,12206.285714285714,20933.268571428573
+62261,Male,47,Other Hispanic,"$75,000 to $99,999",72.3,More than HS,28.6,159,No,Former drinker,Good,9775.57142857143,13498.229142857143
+62262,Female,0,Other Hispanic,"$20,000 to $24,999",10.2,NA,NA,NA,NA,Missing alcohol,Very good,NA,NA
+62263,Male,2,Non-Hispanic White,"$10,000 to $14,999",17.5,NA,18.4,97.4,No,Missing alcohol,Good,NA,NA
+62264,Male,77,Non-Hispanic White,"$35,000 to $44,999",86.5,Less than HS,31.1,166.7,No,Moderate drinker,Good,9155.142857142857,11598.122857142856
+62265,Male,52,Non-Hispanic White,"$35,000 to $44,999",99.3,More than HS,31.4,177.9,No,Heavy drinker,Fair,16145.666666666666,13494.481
+62266,Male,64,Non-Hispanic White,"$20,000 and Over",52.2,More than HS,16.6,177.2,No,Moderate drinker,Fair,NA,NA
+62267,Female,27,Non-Hispanic White,"$25,000 to $34,999",131.6,More than HS,43.9,173.1,No,Missing alcohol,Fair,9703.5,14295.7585
+62268,Female,15,Mexican American,"$20,000 to $24,999",46.3,NA,19.1,155.6,No,Missing alcohol,Very good,8266.57142857143,16712.64385714286
+62269,Male,29,Non-Hispanic Black,"$ 0 to $ 4,999",68.4,Less than HS,22.8,173.1,No,Missing alcohol,Very good,19770.5,18196.857500000002
+62270,Female,33,Other Hispanic,"$15,000 to $19,999",73,More than HS,32.3,150.4,No,Never drinker,Good,NA,NA
+62271,Male,7,Non-Hispanic Black,"$35,000 to $44,999",45.5,NA,24.1,137.5,No,Missing alcohol,Excellent,12647,23363.092666666667
+62272,Male,9,Other Hispanic,"$25,000 to $34,999",41.3,NA,20.9,140.5,No,Missing alcohol,Excellent,14042.333333333334,19476.242
+62273,Female,15,Other Race - Including Multi-Rac,"$75,000 to $99,999",85.1,NA,30,168.3,No,Missing alcohol,Good,NA,NA
+62274,Male,2,Non-Hispanic Black,"$10,000 to $14,999",11.2,NA,15.2,85.9,No,Missing alcohol,Excellent,NA,NA
+62275,Female,41,Other Race - Including Multi-Rac,"$100,000 and Over",57.2,More than HS,21.8,162,No,Moderate drinker,Excellent,17486.571428571428,14105.767714285714
+62276,Male,9,Non-Hispanic White,"$100,000 and Over",23,NA,13.3,131.3,No,Missing alcohol,Excellent,11897,21292.26075
+62277,Female,55,Non-Hispanic White,"$55,000 to $64,999",67.5,More than HS,25,164.2,No,Former drinker,Good,2901.3333333333335,10853.523666666666
+62278,Female,72,Non-Hispanic White,"$35,000 to $44,999",68.6,More than HS,28.3,155.7,No,Former drinker,Very good,5501.142857142857,8739.623714285714
+62279,Male,80,Non-Hispanic Black,"Under $20,000",58.8,Less than HS,21.9,164,No,Former drinker,Good,3597.5714285714284,7064.251571428572
+62280,Female,54,Non-Hispanic Black,"$25,000 to $34,999",62.4,More than HS,24.3,160.1,No,Heavy drinker,Good,7894,18099.857
+62281,Female,13,Non-Hispanic Black,"$25,000 to $34,999",55.2,NA,22.3,157.4,No,Missing alcohol,Very good,9120.166666666666,17041.921333333332
+62282,Female,57,Non-Hispanic Black,"$25,000 to $34,999",75,More than HS,23.7,178,Yes,Former drinker,Good,8702,8183.433000000001
+62283,Male,2,Mexican American,"$65,000 to $74,999",15.7,NA,18.7,91.7,No,Missing alcohol,Good,NA,NA
+62284,Female,64,Non-Hispanic White,"$45,000 to $54,999",68.9,More than HS,25.6,163.9,No,Never drinker,Good,12120.714285714286,17328.11342857143
+62285,Female,17,Non-Hispanic White,"$25,000 to $34,999",78.9,NA,33.1,154.5,No,Missing alcohol,Very good,6544.428571428572,14613.389571428572
+62286,Male,30,Non-Hispanic Black,NA,124.5,HS/HS equivalent,41,174.3,No,Missing alcohol,Good,4453.571428571428,10515.059714285715
+62287,Female,73,Non-Hispanic Black,"$25,000 to $34,999",74,More than HS,26.8,166.2,No,Missing alcohol,Good,5317.5,11462.898166666666
+62288,Male,29,Non-Hispanic White,"$55,000 to $64,999",64.1,More than HS,20.1,178.5,No,Former drinker,Good,8360.8,10790.137
+62289,Male,71,Other Race - Including Multi-Rac,"$10,000 to $14,999",88.7,Less than HS,28.8,175.4,No,Moderate drinker,Excellent,4786.428571428572,7781.276142857143
+62290,Female,2,Non-Hispanic Black,"$ 0 to $ 4,999",11.6,NA,15.5,86.6,No,Missing alcohol,Excellent,NA,NA
+62291,Male,56,Other Race - Including Multi-Rac,"$75,000 to $99,999",91.9,More than HS,29.9,175.4,No,Missing alcohol,Fair,16307.6,18849.943
+62292,Male,80,Non-Hispanic White,"$100,000 and Over",67.9,More than HS,25.2,164.1,No,Missing alcohol,Poor,NA,NA
+62293,Male,67,Non-Hispanic White,"$10,000 to $14,999",63,More than HS,21.3,171.8,No,Missing alcohol,Good,3049,8878.8956
+62294,Male,9,Other Hispanic,"$10,000 to $14,999",41.6,NA,19.9,144.7,No,Missing alcohol,Good,23249.428571428572,25197.79442857143
+62295,Female,69,Other Hispanic,"$ 5,000 to $ 9,999",79.2,Less than HS,32.7,155.7,No,Former drinker,Poor,5713.142857142857,12949.621428571429
+62296,Male,19,Non-Hispanic Black,"$100,000 and Over",120.7,NA,40.3,173.1,No,Missing alcohol,Very good,20768.166666666668,20276.896
+62297,Male,43,Non-Hispanic Black,"$65,000 to $74,999",87.8,More than HS,31.1,167.9,No,Moderate drinker,Very good,12364.857142857143,14396.322428571428
+62298,Male,15,Non-Hispanic White,"$75,000 to $99,999",84.6,NA,26.6,178.2,No,Missing alcohol,Very good,12601.857142857143,19293.214571428573
+62299,Male,8,Other Race - Including Multi-Rac,"$20,000 and Over",32.4,NA,15.5,144.6,No,Missing alcohol,Excellent,9081.285714285714,20313.981428571427
+62300,Female,6,Non-Hispanic Black,"$75,000 to $99,999",28.3,NA,18.3,124.2,No,Missing alcohol,Very good,8121.75,19848.347
+62301,Male,23,Non-Hispanic Black,"$20,000 and Over",101.9,Less than HS,33,175.6,No,Moderate drinker,Excellent,17692.14285714286,15925.457142857143
+62302,Female,51,Other Hispanic,NA,60.6,Less than HS,25.4,154.6,Borderline,Former drinker,Fair,9051.857142857143,15715.888142857142
+62303,Female,76,Non-Hispanic White,"$25,000 to $34,999",79.8,HS/HS equivalent,31.9,158.1,No,Never drinker,Fair,5947.833333333333,15724.318
+62304,Female,6,Mexican American,"$25,000 to $34,999",24.5,NA,17.2,119.2,No,Missing alcohol,Good,12779,24257.533
+62305,Male,10,Mexican American,"$55,000 to $64,999",59.2,NA,25.6,152.1,No,Missing alcohol,Excellent,8258.42857142857,17600.841285714287
+62306,Male,0,Other Hispanic,"$20,000 and Over",8.2,NA,NA,NA,NA,Missing alcohol,Good,NA,NA
+62307,Male,61,Non-Hispanic Black,"$15,000 to $19,999",113.8,HS/HS equivalent,33.5,184.4,Yes,Former drinker,Fair,4441.857142857143,8279.402714285714
+62308,Female,78,Non-Hispanic White,"$35,000 to $44,999",63.1,HS/HS equivalent,24.6,160.2,No,Missing alcohol,Very good,6870.8,12844.6328
+62309,Female,47,Mexican American,"$15,000 to $19,999",76.7,Less than HS,34,150.3,Yes,Former drinker,Fair,12308,16085.076
+62310,Female,8,Non-Hispanic Black,"$ 0 to $ 4,999",33.4,NA,18.7,133.6,No,Missing alcohol,Excellent,16026.833333333334,22393.407
+62311,Male,18,Non-Hispanic White,"$100,000 and Over",78.8,NA,24.4,179.8,No,Never drinker,Very good,11679.285714285714,15196.930571428571
+62312,Female,63,Mexican American,"$45,000 to $54,999",80.9,Less than HS,34.7,152.6,Yes,Former drinker,Very good,17201.5,18130.0395
+62313,Male,7,Mexican American,"$20,000 to $24,999",52.3,NA,31.1,129.7,No,Missing alcohol,Good,11544.5,21568.624833333335
+62314,Male,61,Non-Hispanic Black,"$10,000 to $14,999",98.5,HS/HS equivalent,34.2,169.6,Yes,Former drinker,Fair,2107.5714285714284,5234.519
+62315,Female,80,Non-Hispanic Black,NA,49,Less than HS,22.7,147,No,Never drinker,Fair,1898,6146.446714285714
+62316,Male,39,Other Hispanic,"$15,000 to $19,999",61.7,Less than HS,21.5,169.6,No,Missing alcohol,Excellent,NA,NA
+62317,Male,46,Non-Hispanic White,"$35,000 to $44,999",86.7,More than HS,27.6,177.1,Yes,Missing alcohol,Good,16774,16191.279999999999
+62318,Female,0,Non-Hispanic White,"$ 5,000 to $ 9,999",9.7,NA,NA,NA,NA,Missing alcohol,Excellent,NA,NA
+62319,Female,4,Non-Hispanic Black,"$ 0 to $ 4,999",20.7,NA,15.8,114.3,No,Missing alcohol,Excellent,NA,NA
+62320,Female,64,Non-Hispanic White,"$35,000 to $44,999",77.5,More than HS,30,160.8,No,Missing alcohol,Very good,5442,7554.308
+62321,Female,8,Other Race - Including Multi-Rac,"$75,000 to $99,999",25.6,NA,16.2,125.6,No,Missing alcohol,Excellent,8824.714285714286,19361.974714285716
+62322,Female,4,Non-Hispanic Black,"$15,000 to $19,999",25.7,NA,19.1,116,No,Missing alcohol,Excellent,NA,NA
+62323,Female,2,Non-Hispanic Black,"$ 0 to $ 4,999",11.3,NA,15.1,86.4,No,Missing alcohol,Excellent,NA,NA
+62324,Female,60,Mexican American,"$10,000 to $14,999",64.4,More than HS,28,151.6,No,Missing alcohol,Fair,NA,NA
+62325,Female,43,Non-Hispanic Black,"$ 0 to $ 4,999",50.4,HS/HS equivalent,18.4,165.7,No,Heavy drinker,Good,9137,8961.92
+62326,Male,69,Non-Hispanic White,"$65,000 to $74,999",81.6,More than HS,26.4,175.9,No,Missing alcohol,Good,2661,8350.8695
+62327,Female,19,Non-Hispanic Black,"$25,000 to $34,999",117.1,NA,38.5,174.4,No,Never drinker,Good,NA,NA
+62328,Female,9,Non-Hispanic Black,"$100,000 and Over",28.4,NA,14.9,138,No,Missing alcohol,Very good,10158,22810.912
+62329,Male,2,Other Hispanic,"$10,000 to $14,999",16.1,NA,NA,NA,No,Missing alcohol,Good,NA,NA
+62330,Female,33,Other Race - Including Multi-Rac,"$75,000 to $99,999",50.9,More than HS,18.4,166.2,No,Missing alcohol,Good,5535.666666666667,10431.118666666667
+62331,Male,9,Other Race - Including Multi-Rac,"$75,000 to $99,999",33.1,NA,16.6,141.4,No,Missing alcohol,Excellent,10073,19171.474142857143
+62332,Male,22,Non-Hispanic White,"$15,000 to $19,999",112.7,More than HS,32.6,186,No,Never drinker,Fair,6533.333333333333,10218.191333333332
+62333,Female,45,Other Race - Including Multi-Rac,"$20,000 and Over",57.2,HS/HS equivalent,20.1,168.6,No,Missing alcohol,Fair,14259,23642.96
+62334,Male,9,Non-Hispanic White,"$20,000 to $24,999",49.9,NA,26.2,138,No,Missing alcohol,Good,10538.666666666666,11158.805333333334
+62335,Male,14,Other Hispanic,"$75,000 to $99,999",56.2,NA,24.2,152.5,No,Missing alcohol,Very good,14741.4,19617.659200000002
+62336,Male,55,Other Hispanic,"$65,000 to $74,999",77,More than HS,28.5,164.4,No,Moderate drinker,Good,7569,10693.292
+62337,Female,10,Mexican American,"$35,000 to $44,999",33,NA,17.7,136.6,No,Missing alcohol,Good,11520.142857142857,22561.019571428573
+62338,Female,2,Mexican American,"$20,000 to $24,999",NA,NA,NA,NA,No,Missing alcohol,Excellent,NA,NA
+62339,Male,29,Non-Hispanic White,"$100,000 and Over",94.4,More than HS,29.2,179.7,No,Heavy drinker,Good,19488,18270.789
+62340,Male,44,Non-Hispanic White,"$25,000 to $34,999",77.6,More than HS,25.9,173.2,No,Missing alcohol,Very good,NA,NA
+62341,Male,8,Mexican American,"$35,000 to $44,999",26.1,NA,15,132,No,Missing alcohol,Fair,9504.75,20835.713499999998
+62342,Female,38,Non-Hispanic White,"$45,000 to $54,999",91.3,More than HS,32.9,166.6,No,Moderate drinker,Good,4354.166666666667,12881.6
+62343,Male,28,Non-Hispanic Black,"$20,000 to $24,999",76.7,More than HS,25.2,174.5,No,Moderate drinker,Very good,13204.142857142857,17201.432285714287
+62344,Female,32,Non-Hispanic Black,NA,NA,More than HS,NA,NA,No,Missing alcohol,Excellent,NA,NA
+62345,Female,38,Non-Hispanic White,"$100,000 and Over",82.2,More than HS,31.9,160.4,No,Former drinker,Good,NA,NA
+62346,Male,19,Other Race - Including Multi-Rac,NA,80.3,NA,27.4,171.3,No,Moderate drinker,Excellent,9756.285714285714,14110.579714285714
+62347,Female,71,Non-Hispanic White,"$10,000 to $14,999",65.7,HS/HS equivalent,24,165.4,No,Never drinker,Very good,10005.42857142857,17632.76457142857
+62348,Female,19,Non-Hispanic Black,"$35,000 to $44,999",49.9,NA,22,150.7,No,Missing alcohol,Very good,NA,NA
+62349,Female,23,Non-Hispanic White,"$45,000 to $54,999",106,More than HS,38,167.1,No,Missing alcohol,Fair,2553.75,9907.054250000001
+62350,Female,43,Non-Hispanic White,"$35,000 to $44,999",58.7,HS/HS equivalent,22.3,162.1,No,Heavy drinker,Excellent,16306.714285714286,16700.209714285713
+62351,Male,7,Non-Hispanic White,"$20,000 to $24,999",27.9,NA,18.7,122,No,Missing alcohol,Good,7829.857142857143,18576.078714285715
+62352,Female,3,Non-Hispanic Black,"$45,000 to $54,999",14.8,NA,14.6,100.7,No,Missing alcohol,Good,NA,NA
+62353,Male,80,Non-Hispanic White,"$100,000 and Over",79.2,More than HS,27.8,168.9,Yes,Moderate drinker,Fair,4963.5,13011.2205
+62354,Female,11,Non-Hispanic White,"$45,000 to $54,999",43.1,NA,17.8,155.6,No,Missing alcohol,Very good,9475.142857142857,16596.260285714285
+62355,Female,16,Other Race - Including Multi-Rac,"$35,000 to $44,999",55.6,NA,20.7,164,No,Missing alcohol,Good,4919,9142.3626
+62356,Female,14,Mexican American,"$20,000 and Over",51.2,NA,20.2,159.3,No,Missing alcohol,Very good,NA,NA
+62357,Male,36,Non-Hispanic White,"$100,000 and Over",91.6,More than HS,25.6,189.3,No,Heavy drinker,Very good,NA,NA
+62358,Female,0,Mexican American,"$35,000 to $44,999",6.8,NA,NA,NA,NA,Missing alcohol,Excellent,NA,NA
+62359,Female,54,Mexican American,"$35,000 to $44,999",55.4,Less than HS,27.1,143,Yes,Never drinker,Poor,10181.857142857143,19066.772285714287
+62360,Male,17,Non-Hispanic Black,"$35,000 to $44,999",66,NA,18.9,186.8,No,Missing alcohol,Good,7175.75,11019.758749999999

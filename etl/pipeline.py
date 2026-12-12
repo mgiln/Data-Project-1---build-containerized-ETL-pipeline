@@ -162,7 +162,7 @@ def run_pipeline(input_path: str | Path, output_dir: str | Path) -> dict:
 def main() -> None:
     """can accept personal choice of where the input or output saves"""
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--input", default="data/nhanes_data_small.csv")
+    parser.add_argument("--input", default="data/nhanes_sample.csv")
     parser.add_argument("--output", default="output")
     args = parser.parse_args()
     metrics = run_pipeline(args.input, args.output)

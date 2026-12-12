@@ -12,4 +12,4 @@ COPY tests/ ./tests/
 COPY data/ ./data/
 COPY expected/ ./expected/
 
-CMD ["python", "-m", "etl.pipeline", "--input", "/app/data/nhanes_data_small.csv", "--output", "/app/output"]
+CMD ["python", "-m", "etl.pipeline", "--input", "/app/data/nhanes_sample.csv", "--output", "/app/output"]
